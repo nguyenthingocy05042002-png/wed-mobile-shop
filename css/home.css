@@ -42,3 +42,8 @@
     height: 46px;
     margin-bottom: 10px;
 }
+
+/* Nút nhập tên trong phần lời chào */
+.intro .btn {
+    margin-top: 10px;
+}
