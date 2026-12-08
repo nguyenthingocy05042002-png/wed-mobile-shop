@@ -43,7 +43,6 @@ body {
     color: #ffffff;
     font-size: 20px;
     text-decoration: none;
-    ;
 }
 
 .menu {
@@ -126,7 +125,7 @@ body {
 }
 
 /* 7. Trạng thái cửa hàng ở footer (dùng cho JavaScript) */
-.stratus-open {
+.status-open {
     color: #2ecc71;
     font-weight: bold;
 }

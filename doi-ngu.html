@@ -6,6 +6,7 @@
     <title>Mobile Shop - Trang chủ</title>
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/home.css">
+    <script src="js/common.js" defer></script>
     <style>
         /*===== CSS Dùng chung cho tất cả các trang =====*/
 
@@ -234,9 +235,9 @@
     <div class="container">
         <!-- ===== HEADER (giống nhau ở mọi trang) ===== -->
         <div class="header">
-            <h1 class="logo"><a href="index.html">Mobile Shop</a></h1>
+            <h1 class="logo"><a href="inde.html">Mobile Shop</a></h1>
             <ul class="menu">
-                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="inde.html">Trang chủ</a></li>
                 <li><a href="gioi-thieu.html">Giới thiệu</a></li>
                 <li><a href="san-pham.html">Sản phẩm</a></li>
                 <li><a href="khuyen-mai.html">Khuyến mãi</a></li>
@@ -250,7 +251,7 @@
         <div class="page-title">
             <h2>Đội ngũ</h2>
 
-            <p><a href="index.html">Trang chủ</a> / Đội ngũ</p>
+            <p><a href="inde.html">Trang chủ</a> / Đội ngũ</p>
         </div>
         <!-- ===== ĐỘI NGŨ ===== -->
         <div class="section">
@@ -286,9 +287,10 @@
         </div>
         <!-- ===== FOOTER (giống nhau ở mọi trang) ===== -->
         <div class="footer">
-            <p>&copy; 2026 Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí
+            <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí
 
                 Minh</p>
+            <p id="shop-status"></p>
         </div>
 
     </div>
