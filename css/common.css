@@ -43,7 +43,6 @@ body {
     color: #ffffff;
     font-size: 20px;
     text-decoration: none;
-    ;
 }
 
 .menu {
@@ -123,4 +122,22 @@ body {
     text-align: center;
     padding: 20px;
 
+}
+
+/* 7. Trạng thái cửa hàng ở footer (dùng cho JavaScript) */
+.status-open {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.status-closed {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* 8. Thẻ <button> dùng class btn: bỏ viền mặc định */
+button.btn {
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
 }

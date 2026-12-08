@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <title>Mobile Shop - Giới thiệu</title>
     <link rel="stylesheet" href="css/gioi-thieu.css">
+    <script src="js/common.js" defer></script>
     <style>
         /*===== CSS Dùng chung cho tất cả các trang =====*/
         /* 1. Thiết kế chung */
@@ -12,45 +14,54 @@
             padding: 0;
             box-sizing: border-box;
         }
+
         body {
             font-family: Arial, sans-serif;
             background-color: #f2f2f2;
             color: #333;
             line-height: 1.6;
         }
+
         .container {
             width: 960px;
             margin: 0 auto;
             background-color: #ffffff;
         }
+
         .clear {
             clear: both;
         }
+
         /* 2. Header - Menu */
         .header {
             background-color: #2c3e50;
             padding: 15px 20px;
         }
+
         .logo {
             float: left;
             line-height: 35px;
-        }  
+        }
+
         /* Giúp logo thẳng hàng giữa với menu */
-         .logo a {
+        .logo a {
             color: #ffffff;
             font-size: 20px;
             text-decoration: none;
             font-weight: bold;
         }
+
         .menu {
             float: right;
             list-style: none;
         }
+
         .menu li {
             float: left;
             margin-left: 20px;
             line-height: 35px;
         }
+
         /* Thẳng hàng ngang tắp với logo */
         .menu li a {
             color: #ffffff;
@@ -59,10 +70,12 @@
             display: inline-block;
             white-space: nowrap;
         }
-            /* Không bao giờ bị rớt dòng */
+
+        /* Không bao giờ bị rớt dòng */
         .menu li a:hover {
             color: #f39c12;
         }
+
         /* 3.Tiêu đề trang con */
         .page-title {
             background-color: #f39c12;
@@ -70,22 +83,27 @@
             text-align: center;
             padding: 30px 20px;
         }
+
         .page-title h2 {
             font-size: 30px;
         }
+
         .page-title a {
             color: #ffffff;
         }
+
         /* 4.Khối nội dung và tiêu đề khối */
         .section {
             padding: 30px 0;
         }
+
         .section-title {
             text-align: center;
             color: #2c3e50;
             font-size: 26px;
             margin-bottom: 20px;
         }
+
         /* 5.Nút bấm dùng chung */
         .btn {
             display: inline-block;
@@ -95,9 +113,11 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
         .btn:hover {
             background-color: #c0392b;
         }
+
         /* 6. Footer */
         .footer {
             background-color: #2c3e50;
@@ -105,22 +125,26 @@
             text-align: center;
             padding: 20px;
         }
+
         /* ===== CSS RIÊNG CHO TRANG CHỦ =====*/
         /* Banner */
         .banner img {
             width: 100%;
             display: block;
         }
+
         /* Lời chào */
         .intro {
             text-align: center;
             padding: 30px 60px 0 60px;
         }
+
         .intro h2 {
             color: #2c3e50;
             font-size: 26px;
             margin-bottom: 10px;
         }
+
         /* Thẻ giới thiệu các trang con */
         .card {
             float: left;
@@ -130,42 +154,51 @@
             padding: 20px;
             text-align: center;
         }
+
         .card img {
             width: 80px;
         }
+
         .card h3 {
             color: #2c3e50;
             margin: 10px 0 5px 0;
         }
+
         .card p {
             font-size: 14px;
             height: 46px;
             margin-bottom: 10px;
         }
+
         /* ===== CSS RIÊNG CHO TRANG GIỚI THIỆU ===== */
         /* Câu chuyện: ảnh bên trái, chữ chạy bên phải */
         .about {
             padding: 0 20px;
         }
+
         .about-img {
             float: left;
             width: 400px;
             margin-right: 20px;
             border: 1px solid #dddddd;
         }
+
         .about h3 {
             color: #2c3e50;
             font-size: 22px;
             margin-bottom: 10px;
         }
+
         .about p {
             text-align: justify;
             margin-bottom: 10px;
         }
+
         /* Giá trị cốt lõi: 3 hộp nằm ngang */
         .values {
             background-color: #ecf0f1;
         }
+
         .value-box {
             float: left;
             width: 300px;
@@ -175,19 +208,21 @@
             border-top: 4px solid #f39c12;
             text-align: center;
         }
+
         .value-box h3 {
             color: #f39c12;
             margin-bottom: 5px;
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <!-- ===== HEADER (giống nhau ở mọi trang) ===== -->
         <div class="header">
-            <h1 class="logo"><a href="index.html">Mobile Shop</a></h1>
+            <h1 class="logo"><a href="inde.html">Mobile Shop</a></h1>
             <ul class="menu">
-                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="inde.html">Trang chủ</a></li>
                 <li><a href="gioi-thieu.html">Giới thiệu</a></li>
                 <li><a href="san-pham.html">Sản phẩm</a></li>
                 <li><a href="khuyen-mai.html">Khuyến mãi</a></li>
@@ -200,7 +235,7 @@
         <!-- ===== TIÊU ĐỀ TRANG ===== -->
         <div class="page-title">
             <h2>Giới thiệu</h2>
-            <p><a href="index.html">Trang chủ</a> / Giới thiệu</p>
+            <p><a href="inde.html">Trang chủ</a> / Giới thiệu</p>
         </div>
         <!-- ===== CÂU CHUYỆN ===== -->
         <div class="section">
@@ -236,8 +271,12 @@
         </div>
         <!-- ===== FOOTER (giống nhau ở mọi trang) ===== -->
         <div class="footer">
-            <p>&copy; 2026 Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí Minh</p>
+            <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí
+
+                Minh</p>
+            <p id="shop-status"></p>
         </div>
     </div>
 </body>
+
 </html>
