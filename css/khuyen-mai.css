@@ -81,7 +81,7 @@
     text-align: left;
 }
 
-.succes {
+.success {
     padding: 10px;
     border-left: 4px solid #27ae60;
     background-color: #eafaf1;
@@ -103,7 +103,7 @@
     text-align: center;
 }
 
-.installment-form laber {
+.installment-form label {
     font-weight: bold;
     margin: 0 5px 0 15px;
 }
@@ -134,7 +134,7 @@
 .installment-table td {
     border: 1px solid #dddddd;
     padding: 8px;
-    text-align: canter;
+    text-align: center;
 }
 
 .installment-table th {
