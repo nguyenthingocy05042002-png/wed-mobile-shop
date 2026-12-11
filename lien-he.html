@@ -3,9 +3,11 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Mobile Shop - Trang chủ</title>
+    <title>Mobile Shop - Liên hệ</title>
+    <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/lien-he.css">
     <script src="js/common.js" defer></script>
+    <script src="js/lien-he.js" defer></script>
     <style>
         /*===== CSS Dùng chung cho tất cả các trang =====*/
 
@@ -53,7 +55,6 @@
             color: #ffffff;
             font-size: 20px;
             text-decoration: none;
-            ;
         }
 
         .menu {
@@ -277,17 +278,21 @@
         <!-- ===== FORM LIÊN HỆ ===== -->
         <div class="section form-section">
             <h2 class="section-title">Gửi tin nhắn cho chúng tôi</h2>
-            <form class="contact-form">
-                <label>Họ và tên</label>
-                <input type="text" placeholder="Nhập họ và tên">
-                <label>Email</label>
-                <input type="email" placeholder="Nhập email">
-                <label>Nội dung</label>
-                <textarea rows="5" placeholder="Nhập nội dung tin nhắn"></textarea>
+            <form class="contact-form" id="contact-form" novalidate>
+                <label for="fullname">Họ và tên</label>
+                <input type="text" id="fullname" placeholder="Nhập họ và tên">
+                <p class="field-error" id="fullname-error"></p>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Nhập email">
+                <p class="field-error" id="email-error"></p>
+                <label for="message">Nội dung</label>
+                <textarea id="message" rows="5" placeholder="Nhập nội dung tin nhắn"></textarea>
+                <p class="count" id="message-count">0/500 ký tự</p>
+                <p class="field-error" id="message-error"></p>
                 <button type="submit" class="btn">Gửi tin nhắn</button>
+                <p id="form-result"></p>
             </form>
         </div>
-
         <!-- ===== FOOTER (giống nhau ở mọi trang) ===== -->
         <div class="footer">
             <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí
